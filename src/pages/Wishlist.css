@@ -1,0 +1,109 @@
+
+.mb-4 {
+  text-align:left;
+  font-size: 20px;
+  color: #281a1a;
+  padding: 90px;
+}
+
+
+p {
+  text-align:center;
+  margin-top: 40px;
+  font-size: 20px;
+  color: #181010;
+}
+
+
+.product-grid {
+  display: grid;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+
+.product-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.18);
+}
+
+
+.product-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-name {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #170707;
+}
+
+.product-price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #050c13;
+  margin-bottom: 10px;
+}
+
+
+.product-actions {
+  display: flex;
+  gap: 20px;
+  margin-top: auto;
+}
+
+
+.btn {
+  border:none;
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 20px;
+  font-size: 15PX;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.btn-primary {
+  background-color: #f0f1cd;
+  color: white;
+  flex: 1;
+}
+
+.btn-primary:hover {
+  background-color: #c3187c;
+}
+
+.btn-icon {
+  background-color: #24210e;
+  color: #f0e2e1;
+  padding: 10px;
+}
+
+.btn-icon:hover {
+  background-color: #e47f8d;
+}
+
+ .btn-icon.active {
+  background-color: #ff6b6b;
+  color: white;
+} 
+
+
+
